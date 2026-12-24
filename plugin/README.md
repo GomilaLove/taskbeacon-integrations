@@ -1,18 +1,19 @@
 # TaskBeacon for Claude
 
-TaskBeacon watches scheduled scripts and data jobs (Python, R, Stata, SAS, SPSS, PowerShell, Batch, Node.js, cron, Excel VBA) and integrations such as Power BI and dbt Cloud, and alerts you when a job fails, doesn't run, runs late or sends odd data. This plugin connects Claude to your TaskBeacon account.
+TaskBeacon watches scheduled scripts and data jobs (Python, R, Stata, SAS, SPSS, PowerShell, Batch, Node.js, cron, Excel VBA) and integrations such as Power BI and dbt Cloud, and alerts you when a job fails, doesn't run, runs late or sends odd data. It also watches websites and APIs: whether they answer, how fast, and when the SSL certificate and the domain expire. This plugin connects Claude to your TaskBeacon account.
 
 ## Use it
 
 - Ask "What failed last night?" and Claude lists the jobs with a problem, the reason and the error text your script sent.
 - Ask "Why did the CRM import load only 12 rows today?" and Claude compares the latest run with earlier ones.
+- Ask "Watch example.com and tell me if it goes down". Claude starts a website check (you confirm it); only the address is needed, no code. Later ask "Is my website up?".
 - Paste a scheduled script and ask "Add monitoring to this". Claude creates the job (you confirm it) and puts the reporting lines into your script.
 - Ask "Which jobs were flaky this month?" or "What didn't run while the server was down?".
 - Ask "Monitor all my scheduled scripts". Where Claude may run commands and edit files on your computer (Claude Code, Cowork), it lists your Task Scheduler or cron jobs, and after you confirm the list it creates one job per script, adds the lines (you review each change) and checks that the first report arrives. In a chat without that access, you paste the list and the scripts and get the changed scripts back.
 
 ## What's inside
 
-- The TaskBeacon connector: the remote MCP server at `https://taskbeacon.io/mcp`. You sign in with your TaskBeacon account and choose whether Claude may only read or also set up jobs. Reading works on every plan; creating jobs, pausing or resuming them and changing a schedule are on Pro and Team. Nothing can be deleted through it.
+- The TaskBeacon connector: the remote MCP server at `https://taskbeacon.io/mcp`. You sign in with your TaskBeacon account and choose whether Claude may only read or also set up jobs. Reading works on every plan; creating jobs and website checks, pausing or resuming them and changing a schedule are on Pro and Team. Nothing can be deleted through it.
 - Five skills: `check-failures` (what failed and why), `add-monitoring` (one script), `monitor-everything` (all scheduled scripts on a machine, with a wrapper for programs you don't want to change), `review-stability` (which jobs are flaky or slower) and `catch-up-missed` (what didn't run while a machine was off).
 
 ## Data

@@ -2,7 +2,8 @@
 
 [TaskBeacon](https://taskbeacon.io) watches scheduled scripts and data jobs (Python, R, Stata, SAS, SPSS, PowerShell,
 Batch, Node.js, cron, Task Scheduler, Excel VBA, SQL Server Agent) and alerts you when a job fails, doesn't run, runs
-late or sends odd data, such as zero rows from a script that still exited with code 0.
+late or sends odd data, such as zero rows from a script that still exited with code 0. It also watches websites:
+whether they answer, how fast, and when the SSL certificate and the domain expire.
 
 This repository is the open part of TaskBeacon:
 
@@ -15,8 +16,9 @@ This repository is the open part of TaskBeacon:
 
 ## Use it with Claude or ChatGPT
 
-Add `https://taskbeacon.io/mcp` as a custom connector (Claude) or custom MCP server (ChatGPT) and sign in with your
-TaskBeacon account, then ask "What failed last night?" or "Monitor all my scheduled scripts". Step by step:
+Connect TaskBeacon from Claude's connector directory (https://claude.ai/directory/taskbeacon) or ChatGPT's plugins
+(https://chatgpt.com/plugins/plugin_asdk_app_6aff1b14c00c8191a49a5cab99231451), or add `https://taskbeacon.io/mcp` as a custom connector (Claude) or custom MCP server (ChatGPT), and sign in
+with your TaskBeacon account, then ask "What failed last night?", "Monitor all my scheduled scripts" or "Watch example.com and tell me if it goes down". Step by step:
 https://taskbeacon.io/docs/ai-assistants/
 
 ## What the snippets send
