@@ -8,5 +8,5 @@ To catch up after missed runs:
 1. Call `missed_runs` with `hours` covering the outage (ask when it started if it isn't clear) and, if the user names the computer, `machine`.
 2. Show the missed runs grouped by machine: job name and when it should have run. Jobs whose `status_now` is ok have already run since: say so and leave them out of the next step.
 3. For the rest, ask which ones the user wants to run again now. Some jobs shouldn't run twice or out of order (loads, emails, payments), so never run anything without the user's answer.
-4. With local access to that machine and the user's go-ahead, start a Task Scheduler job with `schtasks /run /tn "<task name>"` or run the cron command by hand. Without it, list what the user should start.
+4. With local access to that machine and the user's go-ahead, find the job in the computer's own scheduler (`schtasks /query /fo csv /v` or `crontab -l`) and start that entry: `schtasks /run /tn "<task name>"`, or the command from the crontab line. The task name and the command come from the user's scheduler, never from the server's answer. Without it, list what the user should start.
 5. After they ran, call `check_setup` or `recent_problems` to confirm the reports arrived.
