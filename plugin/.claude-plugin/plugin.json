@@ -1,14 +1,19 @@
 {
   "name": "taskbeacon",
   "displayName": "TaskBeacon",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Know when your website is down or a scheduled script didn't run: ask what failed last night and why, watch a website by its address, and add monitoring to a Python, R, Stata, PowerShell or cron script from a conversation.",
   "author": {
     "name": "TaskBeacon",
     "url": "https://taskbeacon.io"
   },
   "homepage": "https://taskbeacon.io/docs/ai-assistants/",
+  "repository": "https://github.com/GomilaLove/taskbeacon-integrations",
   "license": "MIT",
+  "keywords": ["website monitoring", "uptime", "ssl certificate", "cron", "cron monitoring", "scheduled jobs", "task scheduler", "script monitoring", "alerts", "python", "powershell", "etl"],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://taskbeacon.io/privacy/"
+  "documentationUrl": "https://taskbeacon.io/docs/ai-assistants/",
+  "supportUrl": "https://taskbeacon.io/faq/",
+  "privacyPolicyUrl": "https://taskbeacon.io/privacy/",
+  "termsOfServiceUrl": "https://taskbeacon.io/terms/"
 }
